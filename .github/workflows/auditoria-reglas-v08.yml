@@ -1,0 +1,22 @@
+name: "Auditoria Externa Reglas Witness Gate v0.8"
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verificar-reglas-formales:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar codigo del cliente
+        uses: actions/checkout@v4
+
+      - name: Auditar equivalencia formal con Witness Gate v0.8.0
+        uses: CarlozSepulveda/witness-gate-action@v0.8.0
+        with:
+          mode: "rule-equiv"
+          rule_v1: "igc_v1.py"
+          rule_v2: "igc_v2.py"
+          output_file: "witness_gate_rule_certificate.json"
