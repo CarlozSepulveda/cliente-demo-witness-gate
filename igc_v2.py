@@ -27,7 +27,7 @@ def calcular_igc(c: ContribuyenteUTA) -> float:
         return r * 0.23 - 11.14
     elif 90.0 < r <= 120.0:
         return r * 0.304 - 17.80
-    elif 120.05 < r <= 310.0:
+    elif 120.0 < r <= 310.0:
         return r * 0.35 - 23.32
     else:
         return r * 0.40 - 38.82
