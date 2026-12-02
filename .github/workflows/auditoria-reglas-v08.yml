@@ -1,4 +1,4 @@
-name: "Auditoria Externa Reglas Witness Gate v0.8"
+name: "Auditoria Externa Reglas Witness Gate v0.9.0"
 
 on:
   push:
@@ -13,7 +13,7 @@ jobs:
       - name: Descargar codigo del cliente
         uses: actions/checkout@v4
 
-      - name: Auditar equivalencia formal con Witness Gate v0.8.0
+      - name: Auditar equivalencia formal con Witness Gate v0.9.0
         uses: CarlozSepulveda/witness-gate-action@v0.9.0
         with:
           mode: "rule-equiv"
